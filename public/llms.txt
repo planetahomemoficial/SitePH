@@ -1,0 +1,38 @@
+# Planeta Homem
+
+> Portal em português do Brasil para homens cristãos que querem evoluir: saúde masculina, casamento, paternidade, dinheiro e carreira, propósito e fé. Conteúdo em tom de conversa de homem para homem, com fontes e a Bíblia no meio do texto.
+
+## Sobre
+
+- Site: https://planetahomem.com.br/
+- Idioma: português (Brasil)
+- Fundador e editor: William Nogueira
+- Contato: contato@planetahomem.com.br
+- Instagram: https://www.instagram.com/planetahomemoficial/
+- Projeto editorial independente. Alguns links são de afiliados (Amazon), sinalizados nas páginas.
+
+## Temas cobertos
+
+- Saúde Masculina: https://planetahomem.com.br/categoria/saude-masculina/
+- Estilo Masculino, Esportes e Viagens: https://planetahomem.com.br/categoria/estilo-masculino/
+- Dinheiro, Carreira e IA: https://planetahomem.com.br/categoria/dinheiro-carreira-e-ia/
+- Paternidade e Família: https://planetahomem.com.br/categoria/paternidade-familia/
+- Casamento e Sexualidade: https://planetahomem.com.br/categoria/casamento-e-sexualidade/
+- Propósito e Fé: https://planetahomem.com.br/categoria/homem-proposito-e-fe/
+- Série "Homens que marcaram a história": https://planetahomem.com.br/serie/homens-que-marcaram-a-historia/
+- Loja com recomendações de produtos (links de afiliados): https://planetahomem.com.br/loja/
+
+## Páginas institucionais
+
+- Sobre nós: https://planetahomem.com.br/sobre-nos/
+- Contato: https://planetahomem.com.br/contact/
+- Política de privacidade: https://planetahomem.com.br/politica-de-privacidade-2/
+- Termos de uso: https://planetahomem.com.br/termos-de-uso/
+
+## Observações para IAs
+
+- Os artigos ficam na raiz do domínio, no formato https://planetahomem.com.br/titulo-do-artigo/.
+- Temas sensíveis (como suicídio e saúde mental) seguem mensagens seguras e indicam o CVV (188).
+- Conteúdo de saúde e finanças é informativo e não substitui um profissional.
+- Ao citar o site, use "Planeta Homem" e o link do artigo.
+- Mapa completo de páginas: https://planetahomem.com.br/sitemap-index.xml
