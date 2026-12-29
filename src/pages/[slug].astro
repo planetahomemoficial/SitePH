@@ -80,7 +80,7 @@ const breadcrumbSchema = {
   <div class="wrap">
     <div class="article-cover">
       <img src={article.data.image} alt={article.data.title} />
-      {article.data.imageCredit && <p class="image-credit">Foto: {article.data.imageCredit}</p>}
+      {article.data.imageCredit && <p class="image-credit">{/^imagem/i.test(article.data.imageCredit) ? "" : "Foto: "}{article.data.imageCredit}</p>}
     </div>
   </div>
 
