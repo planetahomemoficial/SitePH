@@ -14,7 +14,7 @@ No começo da jornada na academia, muitos homens sentem dores intensas e isso po
 
 ## As dores mais comuns no início da academia
 
-Iniciar a academia pode ser desafiador, e as **dores mais comuns no início da academia** são parte desse processo. A dor muscular de início tardio (DMIT) é o que muitos homens experienciam ao realizar exercícios que não estavam acostumados. Este tipo de dor pode surgir até 48 horas após o treino e é um sinal do seu corpo se adaptando. Saber o que esperar pode ajudar a enfrentar essa fase com mais coragem e determinação.
+Iniciar a academia pode ser desafiador, e as **dores mais comuns no início da academia** são parte desse processo. A dor muscular de início tardio (DMIT) é o que muitos homens experienciam ao realizar exercícios que não estavam acostumados. Este tipo de dor pode surgir até 48 horas após o treino e é um sinal do seu corpo se adaptando. Saber o que esperar pode ajudar a enfrentar essa fase com mais coragem e determinação. Se a dor for na lombar e você passa o dia sentado, veja também a [dor lombar de quem trabalha sentado](/dor-lombar-trabalho-sentado/).
 
 ### Principais tipos de dores
 

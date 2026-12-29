@@ -83,7 +83,7 @@ Desconfie de qualquer promessa de "ganho rápido" — o corpo tem um limite biol
 
 ### Preciso de suplemento pra ganhar massa muscular?
 
-Não é obrigatório — é possível ganhar massa só com alimentação. Whey e creatina ajudam pela praticidade e respaldo científico, mas não substituem treino e nutrição consistentes.
+Não é obrigatório — é possível ganhar massa só com alimentação. Whey e creatina ajudam pela praticidade e respaldo científico, mas não substituem treino e nutrição consistentes. Se você tem medo de que a creatina faça mal aos rins, caia o cabelo ou dê inchaço, leia [creatina faz mal? o que a ciência diz sobre rins, calvície e inchaço](/creatina-faz-mal-rins-calvicie-inchaco/).
 
 ### Quanto tempo leva pra ganhar massa muscular visível?
 

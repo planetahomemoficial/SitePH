@@ -92,7 +92,7 @@ Se você é pai, isso é um chamado. Se você **não teve pai presente**, isso n
 
 ### 3. A rachadura do corpo: força que não se mantém
 
-Sedentarismo, comida ruim, sono ruim, pressão alta que ninguém mede. Homem tem o péssimo hábito de **só ir ao médico quando algo quebra**. Quem não cuida do corpo perde energia, ânimo e, muitas vezes, **perde anos**: lembra dos 6,6 anos de diferença?
+Sedentarismo, comida ruim, sono ruim, pressão alta que ninguém mede. O sedentarismo de escritório cobra na coluna: veja a [dor lombar de quem trabalha sentado](/dor-lombar-trabalho-sentado/) e quando procurar médico. Homem tem o péssimo hábito de **só ir ao médico quando algo quebra**. Quem não cuida do corpo perde energia, ânimo e, muitas vezes, **perde anos**: lembra dos 6,6 anos de diferença?
 
 ### 4. A rachadura da voz: o silêncio que mata
 

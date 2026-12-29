@@ -14,7 +14,7 @@ Os **erros que todo homem comete na academia** podem ser um obstáculo a resulta
 
 ## Erros comuns na rotina de treinos
 
-Na jornada fitness, os **erros comuns na rotina de treinos** são mais frequentes do que se imagina. Muitos homens, ao ingressar na academia, cometem deslizes que podem atrasar seu progresso. Um dos erros mais notórios é a **falta de planejamento**. Ir à academia sem um plano claro pode levar a treinos aleatórios e ineficazes. É essencial criar um cronograma de treinos que inclua os principais grupos musculares e os exercícios específicos que você deseja trabalhar.
+Na jornada fitness, os **erros comuns na rotina de treinos** são mais frequentes do que se imagina. Muitos homens, ao ingressar na academia, cometem deslizes que podem atrasar seu progresso. Um dos erros mais notórios é a **falta de planejamento**. Ir à academia sem um plano claro pode levar a treinos aleatórios e ineficazes. É essencial criar um cronograma de treinos que inclua os principais grupos musculares e os exercícios específicos que você deseja trabalhar. Quem passa o dia sentado e vai direto para o peso pesado deveria ler antes sobre [dor lombar de quem trabalha sentado](/dor-lombar-trabalho-sentado/).
 
 ### Importância da técnica correta
 

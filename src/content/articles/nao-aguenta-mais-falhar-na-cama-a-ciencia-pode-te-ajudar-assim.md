@@ -34,6 +34,8 @@ Estudo da Baylor College (2023) revela que homens hipertensos apresentam 68 % ma
 6. Medicações anti-hipertensivas inadequadas
 7. Síndrome metabólica e obesidade
 
+Se o problema veio depois de uma cirurgia de próstata, ou você quer entender melhor essa glândula, leia também [o guia sobre próstata, PSA e toque retal](/prostata-sintomas-psa-toque-retal-o-que-todo-homem-precisa-saber/).
+
 ### Impactos na qualidade de vida
 
 Além da frustração pessoal, estudos mostram que parceiros de homens com **disfunção erétil** relatam queda de 30 % na satisfação conjugal. O problema, portanto, é de casal – e a abordagem deve envolver comunicação aberta e suporte profissional.

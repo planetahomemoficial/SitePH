@@ -96,6 +96,7 @@ Aqui entra a parte que ninguém gosta de ouvir.
 
 - **Shampoo "anticalvície" milagroso.** Shampoo limpa o couro cabeludo. Não muda a ação do DHT no folículo.
 - **Suplemento de biotina, vitaminas e "fórmulas capilares".** Os estudos revisados não mostram benefício consistente para quem não tem deficiência. A conversa de que "falta vitamina" só vale quando um exame mostra isso.
+- **"Creatina causa calvície".** O medo vem de um único estudo pequeno sobre DHT; veja o que ele mostrou e o que não mostrou em [creatina e queda de cabelo](/creatina-faz-mal-rins-calvicie-inchaco/).
 - **Produto sem registro, vendido em rede social ou por mensagem.** Além de não funcionar, pode ter substância que ninguém sabe qual é.
 - **Promessa de cura.** Quem promete "cabelo de volta" para todo mundo está vendendo, não tratando.
 

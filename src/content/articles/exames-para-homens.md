@@ -21,7 +21,7 @@ Independente de idade ou de "me sentir bem", existe um conjunto de exames que fo
 - **Hemograma completo** — retrato geral da saúde, identifica anemia, infecções e outras alterações
 - **Glicemia em jejum** — rastreio de diabetes e pré-diabetes
 - **Perfil lipídico** (colesterol total, LDL, HDL, triglicerídeos) — risco cardiovascular
-- **Função renal e hepática** — como rins e fígado estão trabalhando
+- **Função renal e hepática** — como rins e fígado estão trabalhando. Quem usa creatina deve avisar o médico, porque ela pode subir a creatinina sem lesar o rim ([entenda aqui](/creatina-faz-mal-rins-calvicie-inchaco/))
 - **Aferição de pressão arterial** — simples, rápido, e um dos indicadores mais subestimados que existem
 
 Esse pacote básico não é luxo nem exagero. É o mínimo pra saber se está tudo funcionando como deveria, antes que algum desses pontos vire sintoma.
@@ -30,7 +30,7 @@ Esse pacote básico não é luxo nem exagero. É o mínimo pra saber se está tu
 
 Com a idade, alguns exames passam de "recomendável" para "vale conversar com seu médico sobre isso":
 
-**PSA (antígeno prostático específico):** o rastreamento de câncer de próstata não é uma decisão automática — é uma conversa. A Sociedade Brasileira de Urologia recomenda que homens a partir dos 50 anos (ou 45, em caso de histórico familiar ou outros fatores de risco) discutam com o urologista os benefícios e limitações do exame antes de decidir fazê-lo. Não é "faça e pronto" — é "converse e decida com informação".
+**PSA (antígeno prostático específico):** o rastreamento de câncer de próstata não é uma decisão automática — é uma conversa. A Sociedade Brasileira de Urologia recomenda que homens a partir dos 50 anos (ou 45, em caso de histórico familiar ou outros fatores de risco) discutam com o urologista os benefícios e limitações do exame antes de decidir fazê-lo. Não é "faça e pronto" — é "converse e decida com informação". Sintomas urinários, PSA e toque retal têm um texto à parte: [próstata, sintomas e quando procurar o urologista](/prostata-sintomas-psa-toque-retal-o-que-todo-homem-precisa-saber/).
 
 **Testosterona:** se você já percebeu sintomas como queda de libido, cansaço persistente ou perda de massa muscular sem explicação clara, vale investigar. [Já cobrimos os sintomas, causas e como o diagnóstico é feito em outro artigo aqui do site](/testosterona-baixa/).
 
